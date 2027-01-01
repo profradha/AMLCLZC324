@@ -5,7 +5,7 @@ their colour histograms.
 
 ## Set up
 
-On BITS Prayogshala, open a terminal in workspace and run the following commands
+On [BITS Prayogshala](https://prayogshala.bits-pilani.ac.in/dashboard), open a terminal in workspace and run the following commands
 
 ```bash
 sudo dnf install git -y
