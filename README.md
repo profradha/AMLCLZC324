@@ -3,19 +3,14 @@
 Give it a picture, and it finds the most similar pictures in `images/` by comparing
 their colours.
 
-## Set up (once, on Ubuntu or Debian)
+## Set up
 
 ```bash
-sudo apt update
-sudo apt install -y git python3 python3-venv libgl1 libglib2.0-0
+sudo dnf install git -y
 git clone https://github.com/profradha/AMLCLZC324.git
 cd AMLCLZC324
-python3 -m venv venv
-source venv/bin/activate
 pip install -e .
 ```
-
-In each new terminal, go to the `AMLCLZC324` folder and run `source venv/bin/activate` again.
 
 ## Use it
 
