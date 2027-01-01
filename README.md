@@ -1,21 +1,18 @@
-# AMLCLZC324: Image Search Engine
+# AMLCLZC324 Prayogshala: Image Search Engine
 
 Give it a picture, and it finds the most similar pictures in `images/` by comparing
-their colours.
+their colour histograms.
 
-## Set up (once, on Ubuntu or Debian)
+## Set up
+
+On BITS Prayogshala, open a terminal in workspace and run the following commands
 
 ```bash
-sudo apt update
-sudo apt install -y git python3 python3-venv libgl1 libglib2.0-0
+sudo dnf install git -y
 git clone https://github.com/profradha/AMLCLZC324.git
 cd AMLCLZC324
-python3 -m venv venv
-source venv/bin/activate
 pip install -e .
 ```
-
-In each new terminal, go to the `AMLCLZC324` folder and run `source venv/bin/activate` again.
 
 ## Use it
 
@@ -27,6 +24,10 @@ query cat-statue-query.jpg
 `index` reads the collection, and `query` lists the best matches (lower score = more similar).
 The matches are also saved as a picture in `results/`, and open in a window if you have a
 desktop. Press any key to close it.
+
+Here is the sample output
+
+![Query image cat-statue-query.jpg and its 10 most similar images](docs/sample-output.png)
 
 To use your own pictures, add them to `images/` (the collection) and `queries/` (the pictures
 to search with), then run the same two commands.
