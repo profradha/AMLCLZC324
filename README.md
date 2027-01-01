@@ -27,7 +27,7 @@ desktop. Press any key to close it.
 
 Here is the sample output
 
-
+![Query image cat-statue-query.jpg and its 10 most similar images](docs/sample-output.png)
 
 To use your own pictures, add them to `images/` (the collection) and `queries/` (the pictures
 to search with), then run the same two commands.
